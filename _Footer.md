@@ -1,1 +1,1 @@
-<Brought to you with :heart: by Lotte Noorlander 2020/>
+<Brought to you with :heart: by Lotte Noorlander :copyright:2020 />
