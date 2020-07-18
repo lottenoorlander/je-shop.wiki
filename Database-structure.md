@@ -62,9 +62,20 @@ Sale*
 name | type
 ------------ | ------------- 
 id                | uuid  
-payment_type      | uuid
 paid_on           | date
+PaymentDetails*
 Sale*
+
+## PaymentDetails  
+name | type | options
+------------ | ------------- | -----------|
+id           | uuid   
+type         | char          | Stripe - Paypal   
+reference    | uuid   
+
+
+*This needs to be filled in further when I know more about what Stripe and Paypal need to be stored.*
+*May need a slightly different structure or different tables depending on which of the two is used*
 
 ## Problems
 name | type
