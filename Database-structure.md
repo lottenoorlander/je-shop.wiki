@@ -42,9 +42,9 @@ name       | char
 name | type
 ------------ | ------------- 
 id                | uuid   
-Email address     | nvarchar  
-Shipping address  | varchar  
-Total cost        | dec  
+email address     | nvarchar  
+shipping address  | varchar  
+total cost        | dec  
 isCompleted       | boolean
 Problem*
 Item*
