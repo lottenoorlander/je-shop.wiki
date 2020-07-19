@@ -63,10 +63,10 @@ name | type
 ------------ | ------------- 
 id                | uuid  
 paid_on           | date
-PaymentDetails*
+PaymentReference*
 Sale*
 
-## PaymentDetails  
+## PaymentReferences  
 name | type | options
 ------------ | ------------- | -----------|
 id           | uuid   
